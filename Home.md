@@ -1,4 +1,4 @@
-Welcome to the civic_engagement_canada wiki!
+# Welcome to the civic_engagement_canada wiki! #
 
 This project is an investigation into different aspects of civic engagement in Canada
 
@@ -7,14 +7,22 @@ The roadmap and plan as it evolves:
 Two forms of civic engagement are of primary interest, Voter Turnout and Social Economy Organizations
 
 1) Voter Turnout
+
 1.1) Federal
+
 1.2) Provincial
+
 1.3) Municipal
 
 2) Social Economy Organizations, including
-2.1) Nonprofits
-2.2) Cooperatives
-2.3) Unincorporated grassroots organizations
+
+2.1) Charities
+
+2.2) Nonprofits
+
+2.3) Cooperatives
+
+2.4) Unincorporated grassroots organizations
 
 Analysis: Correlations and Regression testing between for example: Municipal Voter Turnout and Nonprofit Organization Density by Postal Code
 
