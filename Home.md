@@ -4,7 +4,7 @@ This project is an investigation into different aspects of civic engagement in C
 
 The roadmap and plan as it evolves:
 
-Two forms of civic engagement are of primary interest, Voter Turnout and Social Economy Organizations
+Two forms of civic engagement are of primary interest, Voter Turnout and Social Economy Organizations.  Theses two aspects of civic engagement are highly related, see References and Further Readings.
 
 ## 1) Voter Turnout
 
@@ -26,7 +26,7 @@ Two forms of civic engagement are of primary interest, Voter Turnout and Social 
 
 Analysis: Correlations and Regression testing between for example: Municipal Voter Turnout and Nonprofit Organization Density by Postal Code
 
-##References and further reading
+##References and Further Reading
 
 The main study of interest that could be replicated in Canada:
 
