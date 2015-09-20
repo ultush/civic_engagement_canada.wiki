@@ -1,10 +1,15 @@
 #1. Federal Elections
 Elections Canada Past Elections Page: 
 http://www.elections.ca/content.aspx?section=ele&dir=pas&document=index&lang=e
+
 Forty-First General Election 2011: Official Voting Results
+
 Fortieth General Election 2008: Official Voting Results
+
 Thirty-ninth General Election 2006: Official Voting Results
+
 Thirty-eighth General Election 2004: Official Voting Results
+
 Thirty-seventh General Election 2000: Official Voting Results: Poll-by-poll Results
 Issue: last file is available as web page only, need a scraper or copy & paste 
 
@@ -12,79 +17,84 @@ Issue: last file is available as web page only, need a scraper or copy & paste
 #2. Provincial Elections
 http://www.elections.on.ca/en-CA/Tools/PastResults.htm
 File: Summary of Valid Votes Cast for Each Candidate 2014 (132 KB Excel) 
+
 File: Summary of Valid Votes Cast for Each Candidate 2011 (111 KB Excel)  
+
 File: 2007 General Election - Poll by Poll Returns (Excel Zipped ~600 KB) - Election Summary in pdf
+
 File: 2003 General Election - Poll by Poll Returns (Excel Zipped ~500 KB) - Election Summary as web page
+
 File: 1999 General Election - Poll by Poll Returns (Excel Zipped File ~500KB)
+
 File: 1995 General Elections - Election Returns - Poll by Poll Results (web page)
 Issue: last file is available as web page only, need a scraper or copy & paste 
 
 #3. Municipal Elections
 ##3.1 Toronto 
 toronto.ca/open
+
 Election Results (Official)
 Election poll by poll results data from the 2003, 2006, 2010 and 2014 elections. (XLS)
+
 ##3.2 Mississauga
 
-Ajax 	Town 
+## Ajax 	Town 
 
-Aurora 	Town 
+## Aurora 	Town 
 
-Brampton 	City 
+## Brampton 	City 
 
-Brock 	Township 
+## Brock 	Township 
 
-Burlington 	City 
+## Burlington 	City 
 
-Caledon 	Town 
+## Caledon 	Town 
 
-Clarington 	Municipality 
+## Clarington 	Municipality 
 
-Durham region 	Regional Municipality 
+## Durham region 	Regional Municipality 
 
-East Gwillimbury 	Town 
+## East Gwillimbury 	Town 
 
-Georgina 	Town 
+## Georgina 	Town 
 
-Halton region 	Regional Municipality 
+## Halton region 	Regional Municipality 
 
-Halton Hills 	Town 
+## Halton Hills 	Town 
 
-Hamilton 	City 
+## Hamilton 	City 
 
-King 	Township 
+## King 	Township 
 
-Markham City 
+## Markham City 
 
-Milton 	Town 
+## Milton 	Town 
 
-Mississauga 	City 
+## Mississauga 	City 
 
-Newmarket 	Town 
+## Newmarket 	Town 
 
-Oakville 	Town 
+## Oakville 	Town 
 
-Oshawa 	City 
+## Oshawa 	City 
 
-Peel region 	Regional Municipality 
+## Peel region 	Regional Municipality 
 
-Pickering 	City 
+## Pickering 	City 
 
-Richmond Hill 	Town 
+## Richmond Hill 	Town 
 
-Scugog 	Township 
+## Scugog 	Township 
 
-Toronto 	City 
+## Uxbridge 	Township 
 
-Uxbridge 	Township 
+## Vaughan 	City 
 
-Vaughan 	City 
+## Whitby 	Town 
 
-Whitby 	Town 
+## WhitchurchÐStouffville 	Town/Municipality 
 
-WhitchurchÐStouffville 	Town/Municipality 
-
-York region 	Regional Municipality 
+## York region 	Regional Municipality 
 
 
 #4. Charities
