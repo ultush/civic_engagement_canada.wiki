@@ -1,4 +1,4 @@
-1. Federal Elections
+#1. Federal Elections
 Elections Canada Past Elections Page: 
 http://www.elections.ca/content.aspx?section=ele&dir=pas&document=index&lang=e
 Forty-First General Election 2011: Official Voting Results
@@ -9,7 +9,7 @@ Thirty-seventh General Election 2000: Official Voting Results: Poll-by-poll Resu
 Issue: last file is available as web page only, need a scraper or copy & paste 
 
 
-2. Provincial Elections
+#2. Provincial Elections
 http://www.elections.on.ca/en-CA/Tools/PastResults.htm
 File: Summary of Valid Votes Cast for Each Candidate 2014 (132 KB Excel) 
 File: Summary of Valid Votes Cast for Each Candidate 2011 (111 KB Excel)  
@@ -19,7 +19,7 @@ File: 1999 General Election - Poll by Poll Returns (Excel Zipped File ~500KB)
 File: 1995 General Elections - Election Returns - Poll by Poll Results (web page)
 Issue: last file is available as web page only, need a scraper or copy & paste 
 
-3. Municipal Elections
+#3. Municipal Elections
 3.1 Toronto 
 toronto.ca/open
 Election Results (Official)
@@ -27,15 +27,15 @@ Election poll by poll results data from the 2003, 2006, 2010 and 2014 elections.
 3.1 Mississauga
 
 
-4. Charities
+#4. Charities
 
 
-4. Nonprofit Organizations
+#5. Nonprofit Organizations
 
 
-5. Cooperatives
+#6. Cooperatives
 
-6. Unincorporated Grassroots Organizations
+#7. Unincorporated Grassroots Organizations
 
 Issue I1: Convert Postal code to Riding or vice versa to link organization locations to ridings
 Use http://represent.opennorth.ca/  
