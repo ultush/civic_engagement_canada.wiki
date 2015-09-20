@@ -20,11 +20,71 @@ File: 1995 General Elections - Election Returns - Poll by Poll Results (web page
 Issue: last file is available as web page only, need a scraper or copy & paste 
 
 #3. Municipal Elections
-3.1 Toronto 
+##3.1 Toronto 
 toronto.ca/open
 Election Results (Official)
 Election poll by poll results data from the 2003, 2006, 2010 and 2014 elections. (XLS)
-3.1 Mississauga
+##3.2 Mississauga
+
+Ajax 	Town 
+
+Aurora 	Town 
+
+Brampton 	City 
+
+Brock 	Township 
+
+Burlington 	City 
+
+Caledon 	Town 
+
+Clarington 	Municipality 
+
+Durham region 	Regional Municipality 
+
+East Gwillimbury 	Town 
+
+Georgina 	Town 
+
+Halton region 	Regional Municipality 
+
+Halton Hills 	Town 
+
+Hamilton 	City 
+
+King 	Township 
+
+Markham City 
+
+Milton 	Town 
+
+Mississauga 	City 
+
+Newmarket 	Town 
+
+Oakville 	Town 
+
+Oshawa 	City 
+
+Peel region 	Regional Municipality 
+
+Pickering 	City 
+
+Richmond Hill 	Town 
+
+Scugog 	Township 
+
+Toronto 	City 
+
+Uxbridge 	Township 
+
+Vaughan 	City 
+
+Whitby 	Town 
+
+WhitchurchÐStouffville 	Town/Municipality 
+
+York region 	Regional Municipality 
 
 
 #4. Charities
