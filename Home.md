@@ -1,10 +1,16 @@
 # Welcome to the civic_engagement_canada wiki! #
 
-This project is an investigation into different aspects of civic engagement in Canada
+This project is an investigation into different aspects of civic engagement in Canada.
+
+The short term purpose is to determine linkages between voter turnout and social sector organization density.
+ 
+The medium term purpose is to determine the linkages between different aspects of civic engagement.
+
+The long-term purpose to determine pathways for increasing civic engagement. 
 
 The roadmap and plan as it evolves:
 
-Two forms of civic engagement are of primary interest, Voter Turnout and Social Economy Organizations.  Theses two aspects of civic engagement are highly related, see References and Further Readings.
+Two forms of civic engagement are of initial interest, Voter Turnout and Social Economy Organizations.  These two aspects of civic engagement are highly related, see References and Further Readings.
 
 ## 1) Voter Turnout
 
@@ -53,4 +59,9 @@ http://maytree.com/policy-and-insights/publications/who-votes-in-toronto.html
 http://neighbourhoodchange.ca/
 - Professor David Hulchanski's site highly recommended if you have not come across it yet
 
+Additional directions for the project?
+
+Additional layers of data for analysis could include the Canadian Well Being Index (which includes measures on Democratic Engagement)
+
+https://uwaterloo.ca/canadian-index-wellbeing/
 
