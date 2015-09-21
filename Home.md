@@ -13,7 +13,7 @@ The **long-term purpose** to determine pathways for increasing civic engagement.
 The analysis can be replicated fr other metropolitan areas in Canada for broader comparisons
 
 
-The roadmap and plan as it evolves:
+The **roadmap and plan** as it evolves:
 
 Two forms of civic engagement are of initial interest, Voter Turnout and Social Economy Organizations.  These two aspects of civic engagement are highly related, see References and Further Readings.
 
@@ -35,7 +35,22 @@ Two forms of civic engagement are of initial interest, Voter Turnout and Social 
 
 2.4) Unincorporated grassroots organizations
 
-Analysis: Correlations and Regression testing between for example: Municipal Voter Turnout and Nonprofit Organization Density by Postal Code
+**Analysis**: The analysis would include Correlations and Regression testing between for example: Municipal Voter Turnout and Nonprofit Organization Density by Postal Code
+
+Step 1: Identify Data Sources
+
+Step 2: Cleanup Data
+
+Step 3: Convert/Transform data if required 
+
+Step 4: Test hypotheses 
+
+Step 5: Map/Visualize Data ?
+
+Step 6: Update Hypotheses and retest
+
+Step 7: Writeup conclusions
+
 
 ##References and Further Reading
 
@@ -51,22 +66,29 @@ Higher Income Inequality (Gini Coefficient) = Higher density of nonprofits in a 
 
 Higher Ethno-Racial Diversity = Lower density of nonprofits in a US county
 
-With ethno-racial diversity increasing in Canadian cities, the last conclusion is cause for concern.
-With income inequality increasing in Canada, the second conclusion is positive for the nonprofit sector, but not necessarily positive for everyone
+With ethno-racial diversity increasing in Canadian cities, the last conclusion is a cause for concern.
+With income inequality increasing in Canada, the second conclusion is positive for the nonprofit sector, but not necessarily positive for everyone.
 
 ###Further reading:
 
 Meinhard, A., Faridi, F., O’Connor, P., & Randhawa, M. (2011). Civic Participation of Visible Minorities in Canadian Society: The Role of Nonprofit Organizations in Canada’s Four Most Diverse Cities. Toronto, ON: Centre for Voluntary Sector Studies, Ryerson University.
 
 http://maytree.com/policy-and-insights/publications/who-votes-in-toronto.html
-- Profesor Myer Siemitycki's research
+- Professor Myer Siemitycki's research
 
 http://neighbourhoodchange.ca/
 - Professor David Hulchanski's site is highly recommended if you interested in this area
 
 ##Additional directions for the project?
 
-Additional layers of data for analysis could include the Canadian Well Being Index (which includes measures on Democratic Engagement)
+Additional layers of data for analysis could include: 
+
+The Canadian Well Being Index (which includes measures on Democratic Engagement)
 
 https://uwaterloo.ca/canadian-index-wellbeing/
 
+The Community Data project (on which Toronto Neighborhood Improvement Areas are based)
+
+http://communitydata.ca/
+
+Need to be one of the member organizations
