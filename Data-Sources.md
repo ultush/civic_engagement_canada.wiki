@@ -1,7 +1,10 @@
-The data sources should preferably be: 
+Data source preferences: 
+
 1) Free and Open data
-2) Licenses  that allow republishing
-3) Machine readable CSV or XL files
+
+2) Licenses that allow republishing
+
+3) Database freindly CSV or XL files
 
 If we cant find datasets that meet the above requirements, other options will be explored
 
@@ -107,7 +110,10 @@ Election poll by poll results data from the 2003, 2006, 2010 and 2014 elections.
 #4. Charities
 
 Government of Canada Charities Listings
+
 http://open.canada.ca/data/en/dataset/8a4fbee5-f2f0-4974-83bf-66644e93988c
+
+File: "Identity:" file contains names, street address, including postal codes
 
 #5. Nonprofit Organizations
 
