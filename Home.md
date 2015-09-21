@@ -1,4 +1,4 @@
-# Welcome to the civic_engagement_canada wiki! #
+# Civic_Engagement_Canada wiki! #
 
 This project is an investigation into different aspects of civic engagement in Canada.
 
@@ -59,7 +59,7 @@ http://maytree.com/policy-and-insights/publications/who-votes-in-toronto.html
 http://neighbourhoodchange.ca/
 - Professor David Hulchanski's site highly recommended if you have not come across it yet
 
-###Additional directions for the project?
+##Additional directions for the project?
 
 Additional layers of data for analysis could include the Canadian Well Being Index (which includes measures on Democratic Engagement)
 
