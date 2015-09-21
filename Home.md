@@ -2,11 +2,16 @@
 
 This project is an investigation into different aspects of civic engagement in Canada.
 
-The short term purpose is to determine linkages between voter turnout and social sector organization density.
+The **short term purpose** is to determine linkages between voter turnout and social sector organization density.
  
-The medium term purpose is to determine the linkages between different aspects of civic engagement.
+The **medium term purpose** is to determine the linkages between different aspects of civic engagement.
 
-The long-term purpose to determine pathways for increasing civic engagement. 
+The **long-term purpose** to determine pathways for increasing civic engagement. 
+
+**Scope**: The current scope is the Greater Toronto Area, which provides some useful comparisons within the city of Toronto as well as comparisons with surrounding cities
+
+The analysis can be replicated fr other metropolitan areas in Canada for broader comparisons
+
 
 The roadmap and plan as it evolves:
 
@@ -57,7 +62,7 @@ http://maytree.com/policy-and-insights/publications/who-votes-in-toronto.html
 - Profesor Myer Siemitycki's research
 
 http://neighbourhoodchange.ca/
-- Professor David Hulchanski's site highly recommended if you have not come across it yet
+- Professor David Hulchanski's site is highly recommended if you interested in this area
 
 ##Additional directions for the project?
 
