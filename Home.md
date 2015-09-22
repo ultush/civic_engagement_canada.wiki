@@ -92,3 +92,7 @@ The Community Data project (on which Toronto Neighborhood Improvement Areas are 
 http://communitydata.ca/
 
 Need to be one of the member organizations
+
+Environmental aspects such as density of Community Gardens and how they relate to Civic Engagement?
+
+http://www.tcgn.ca/wiki/wiki.php
